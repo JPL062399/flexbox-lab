@@ -8,11 +8,9 @@ body {
   margin: 0;
 }
 
-/* ========== NAV ========== */
 nav {
-  background-color: white;
+  background: white;
   padding: 8px 16px;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -25,23 +23,13 @@ nav {
   gap: 20px;
 }
 
-nav button {
-  background-color: #ea4c89;
-  border-radius: 8px;
-  padding: 10px 16px;
-  border: 0;
-  color: #ffffff;
-  font-weight: 500;
-}
-
 p {
   margin: 0;
 }
 
-/* ========== HERO ========== */
 section {
   height: 460px;
-  background-color: black;
+  background: black;
   color: white;
   padding: 24px 72px;
 }
@@ -49,9 +37,9 @@ section {
 #hero {
   display: flex;
   flex-direction: column;
-  align-items: center;  
-  justify-content: center; 
-  gap: 20px;             
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
 }
 
 h1,
@@ -74,8 +62,66 @@ input {
   width: 80%;
   max-width: 600px;
   border-radius: 29px;
-  border: 0px;
+  border: 0;
   padding: 0 24px;
+}
+
+main {
+  background: white;
+  padding: 32px 72px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+}
+
+nav button {
+  background: hotpink;
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 0;
+  color: white;
+  font-weight: 500;
+}
+
+.img-placeholder {
+  width: 355px;
+  height: 270px;
+  background: gray;
+  border-radius: 8px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 355px;
+}
+
+.card-footer {
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-footer * {
+  margin-top: 8px;
+}
+
+#subnav {
+  padding: 32px 72px 0;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#subnav button {
+  border-radius: 8px;
+  padding: 10px 16px;
+  border: 1px solid black;
+  background: white;
 }
 
 #trending {
@@ -87,62 +133,8 @@ input {
 }
 
 #trending p {
-  background-color: white;
+  background: white;
   color: black;
   border-radius: 50px;
   padding: 6px 15px;
-}
-
-/* ========== SUB NAV ========== */
-#subnav {
-  padding: 32px 72px 0;
-  background-color: white;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-#subnav button {
-  border-radius: 8px;
-  padding: 10px 16px;
-  border: 1px solid black;
-  background-color: white;
-}
-
-/* ========== MAIN & CARDS ========== */
-main {
-  background-color: white;
-  padding: 32px 72px;
-
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;               
-  justify-content: center; 
-  align-items: center;     
-}
-
-.img-placeholder {
-  width: 355px;
-  height: 270px;
-  background-color: gray;
-  border-radius: 8px;
-}
-
-.card {
-  display: flex;
-  flex-direction: column;
-  width: 355px;            
-}
-
-.card-footer {
-  font-size: 14px;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.card-footer * {
-  margin-top: 8px;
 }
